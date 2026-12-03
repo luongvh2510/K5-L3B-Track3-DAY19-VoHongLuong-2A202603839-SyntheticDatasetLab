@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-03  
 **Project:** LAB 19 · Track 3 · Synthetic Data & Trajectories  
-**Repository:** `K5-L3B-Track3-DAY19-2A202603839-VoHongLuong-SyntheticDatasetLab`
+**Repository:** `K5-L3B-Track3-DAY19-VoHongLuong-2A202603839-SyntheticDatasetLab`
 
 ---
 
