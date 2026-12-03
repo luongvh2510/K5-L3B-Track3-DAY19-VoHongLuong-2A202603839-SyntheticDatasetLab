@@ -8,7 +8,7 @@ Hai phần: **environment** (task + verifier) và **dataset** (sinh → chấm �
 
 - Tên nhóm (`TenNhom`, không dấu, không khoảng trắng): `VoHongLuong`
 - Lớp: `L3B`
-- Nơi nộp (repo, notebook hoặc thư mục; hình thức tự do, miễn người khác mở ra và hiểu được): Repo hiện tại (`K5-L3B-Track3-DAY19-2A202603839-VoHongLuong-SyntheticDatasetLab`)
+- Nơi nộp (repo, notebook hoặc thư mục; hình thức tự do, miễn người khác mở ra và hiểu được): https://github.com/luongvh2510/K5-L3B-Track3-DAY19-2A202603839-VoHongLuong-SyntheticDatasetLab
 - Task nhóm chọn: `OrderSupportEnv` — Agent CSKH xử lý huỷ món/hoàn tiền có voucher, đổi hàng và từ chối theo chính sách trên cơ sở dữ liệu SQLite (mini $\tau$-bench tiếng Việt).
 
 ## Thành viên
