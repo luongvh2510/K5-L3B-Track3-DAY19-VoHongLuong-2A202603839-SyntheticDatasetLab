@@ -1,0 +1,72 @@
+{
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "temperatures": [
+    0.7
+  ],
+  "seed_range": [
+    0,
+    24
+  ],
+  "num_tasks": 25,
+  "total_rollouts": 100,
+  "v1_pass": 25,
+  "v1_pass_rate": 0.25,
+  "v2_pass": 35,
+  "v2_pass_rate": 0.35,
+  "v1_false_positives_caught_by_v2": 8,
+  "duplicates_removed": 16,
+  "unique_kept": 19,
+  "rejected_count": 65,
+  "dpo_pairs_count": 15,
+  "tasks_with_at_least_one_pass": 17,
+  "tasks_with_both_pass_and_fail": 15,
+  "tasks_with_zero_pass": 8,
+  "tasks_all_pass": 2,
+  "total_api_calls": 456,
+  "total_prompt_tokens": 521132,
+  "total_completion_tokens": 18536,
+  "by_archetype": {
+    "partial_cancel_voucher": {
+      "rollouts": 20,
+      "v1_pass": 0,
+      "v2_pass": 0,
+      "v2_pass_rate": 0.0
+    },
+    "reject_expired": {
+      "rollouts": 20,
+      "v1_pass": 4,
+      "v2_pass": 11,
+      "v2_pass_rate": 0.55
+    },
+    "reject_oos": {
+      "rollouts": 20,
+      "v1_pass": 4,
+      "v2_pass": 4,
+      "v2_pass_rate": 0.2
+    },
+    "reject_shipping": {
+      "rollouts": 20,
+      "v1_pass": 3,
+      "v2_pass": 9,
+      "v2_pass_rate": 0.45
+    },
+    "valid_exchange": {
+      "rollouts": 20,
+      "v1_pass": 14,
+      "v2_pass": 11,
+      "v2_pass_rate": 0.55
+    }
+  },
+  "failure_reason_counts": {
+    "refunds_mismatch": 32,
+    "missing_inspect_order_before_action": 30,
+    "step_error_present": 29,
+    "max_steps_exceeded": 27,
+    "missing_finish": 27,
+    "decisions_mismatch": 25,
+    "order_items_mismatch": 14,
+    "products_stock_mismatch": 13,
+    "missing_check_stock_before_action": 1
+  }
+}
